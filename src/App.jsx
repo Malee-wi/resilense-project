@@ -10,6 +10,7 @@ import {
   CardFooter,
 } from "./card";
 import { Badge } from "./badge";
+import Products from './Products';
 
 
 
@@ -23,21 +24,7 @@ function App() {
       <div className="p-4">
         <Navigation name={name} cartCount={cartCount}/>
         <Hero/>
-        <div className="p-4 w-[500px]">
-        <Card className="border-2">
-          <CardHeader>
-            <Badge className="w-fit">New</Badge>
-            <CardTitle>Product Name</CardTitle>
-            <CardDescription>Product Description</CardDescription>
-          </CardHeader>
-          <CardContent>
-            <p>Product Content</p>
-          </CardContent>
-          <CardFooter>            
-            <Button>Buy Now</Button>
-          </CardFooter>
-        </Card>
-      </div>
+        <Products/>
         
       </div>
     </> 
